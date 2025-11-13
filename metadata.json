@@ -1,0 +1,5 @@
+{
+  "name": "Danin Enterprises - Resort Booking Dashboard",
+  "description": "A responsive web app dashboard to manage and visualize resort booking data. It features real-time, dynamic CRUD operations powered by Google Firebase Firestore and interactive charts for analytics.",
+  "requestFramePermissions": []
+}
